@@ -19,3 +19,9 @@ Currently, for simplicity in the prototype our backend is only returing the phot
   * POST "https://wbdv-f19-team1-backend.herokuapp.com/api/" -d { 'type' : 'dog' } <br />
 * Get animal with given id: 
   * GET "https://wbdv-f19-team1-backend.herokuapp.com/api/46536872" <br />
+  * or go to address "https://wbdv-f19-team1-backend.herokuapp.com/api/46536872"
+
+**Heroku Links** <br />
+frontend: https://wbdv-f19-animal-adoption.herokuapp.com/ <br />
+backend: https://wbdv-f19-team1-backend.herokuapp.com/
+
