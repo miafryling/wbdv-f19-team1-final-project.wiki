@@ -7,7 +7,7 @@ We are using the Petfinder API, which allows us to gain data pets available for 
 Currently for the prototype the user can select the type of animal they would like to search by from a drop down menu.
 
 **What is being displayed on our search summary page?** <br />
-The search summary page displays a set of animals available for adoption. It displayed basic information about them such as their name and a preview of their description. If an image is available, a photo of the pet will be shown. We also are displaying a 'like' button for each animal. Refresh the page to see a new set of available pets. This is also where the user inputs the animal type they would like to search by. If none are selected it will search for all animals.
+The search summary page displays a set of animals available for adoption. It displayed basic information about them such as their name and a preview of their description. If an image is available, a photo of the pet will be shown. We also are displaying a 'like' button for each animal. Refresh the page to see a new set of available pets. This is also where the user inputs the animal type they would like to search by. 
 
 **What is being displayed on our details page?** <br />
 Currently, for simplicity in the prototype our backend is only returing the photo, breed, name, and description of selected animal. This information is being shown of the details page. If there was no photo provided, nothing is displayed.
